@@ -23,6 +23,7 @@
 - box **lat1,lon1 lat2,lon2** (1 = lower left, 2 = upper right)
 - line **lat1,lon1 lat2,lon2 latN,lonN**
 - polygon **lat1,lon1 lat2,lon2 lat3,lon3 latN,lonN lat1,lon1**
+
   ## GeoCircle
   - geoMidpoint	**GeoCoordinates**
   - geoRadius:	**integer/float** (meters) or **Distance** (integer/float km)
