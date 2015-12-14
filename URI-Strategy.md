@@ -1,4 +1,3 @@
-# URI Strategy
 ## RESTful URIs
 - `/{collection}`
 - `/{collection}/{resource}`
