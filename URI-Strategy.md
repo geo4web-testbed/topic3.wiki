@@ -7,8 +7,7 @@
 - `/page/{resource}`
 
 ## Dutch Linked Data URI Strategy
-- `/id/{resource}`
-- `/def/{resource}`
+- `/id/{resource}`: 303 redirect to `/doc/{resource}`
 - `/doc/{resource}`
 
 ## Unstructured URIs
