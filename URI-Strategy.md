@@ -1,7 +1,7 @@
 # URI Strategy
 ## RESTful URIs
-- `/collection`
-- `/collection/{resource}`
+- `/{collection}`
+- `/{collection}/{resource}`
 
 ## DBPedia URIs
 - `/page/{resource}`
