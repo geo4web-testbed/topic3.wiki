@@ -10,5 +10,5 @@ first.
 ## Contents
 
 - [[Use cases]]
-- [URI Strategy](URI-Strategy.md)
-- [Relevant Schema.org classes & properties](Relevant-Schema.org-classes-properties.md)
+- [[URI Strategy]]
+- [[Relevant Schema.org classes & properties]]
