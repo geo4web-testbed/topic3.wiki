@@ -9,6 +9,6 @@ first.
 
 ## Contents
 
-[Use cases](Use-cases.md)
-[URI Strategy](URI-Strategy.md)
-[Relevant Schema.org classes & properties](Relevant-Schema.org-classes-properties.md)
+- [Use cases](Use-cases.md)
+- [URI Strategy](URI-Strategy.md)
+- [Relevant Schema.org classes & properties](Relevant-Schema.org-classes-properties.md)
