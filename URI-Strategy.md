@@ -1,3 +1,5 @@
+# URI Strategy
+
 ## RESTful URIs
 To test if RESTful URIs are being crawled by spiders, which would make it very easy to publish existing datasets in a developer-friendly way using Content-Negotiation for the correct presentation.
 - `/{collection}`
