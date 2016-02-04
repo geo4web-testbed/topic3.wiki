@@ -8,6 +8,6 @@ and the [[Apiwise proposal]] first.
 
 ## Contents
 
-- [[Use cases]]
 - [[URI Strategy]]
 - [[Relevant Schema.org classes & properties]]
+- [[Performance & data compactness]]
