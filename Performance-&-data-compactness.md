@@ -1,8 +1,6 @@
 
 # Performance & data compactness
 
-## Geo feature size
-
 Complex geo features provided by base registries (like [multi polygons](http://geojson.org/geojson-spec.html#multipolygon)) are often very accurate.
 Especially when querying feature collections, this results in very large response payloads
 eating up bandwidth and causing slow response times. For web applications, these
@@ -10,13 +8,13 @@ payload sizes are unacceptable and will cause applications to become slow or unr
 
 There are several solutions to overcome this issue:
 
-### Compression
+## Compression
 
 Compression is an easy way to achieve reduction of the response payload size.
 While this will speed up the transfer of the data from the server to the client,
 the data still needs to be uncompressed and loaded into memory within the browser of app.
 
-#### HTTP compression
+### HTTP compression
 
 HTTP compression is a capability that can be built into web servers and web clients
 to improve transfer speed and bandwidth utilization. The most common compression
@@ -35,7 +33,7 @@ Gzip compression:
 Accept-Encoding: gzip
 ```
 
-#### TopoJSON
+### TopoJSON
 
 [TopoJSON](https://nl.wikipedia.org/wiki/TopoJSON) is an extension of GeoJSON that
 encodes topology. Rather than representing geometries discretely, geometries in
@@ -50,13 +48,13 @@ section. Similar to HTTP compression, TopoJSON needs to be decompressed before t
 can be used. Since TopoJSON performs compression at another level than HTTP, these two
 compression methods can be used in conjunction to return the smallest payload possible.
 
-### Reduce precision
+## Reduce precision
 
 Many use cases don't require the level of accuracy the source data offers. To
 simplify geometry to suit the displayed resolution, various line simplification
 algorithms exist.
 
-#### Ramer–Douglas–Peucker
+### Ramer–Douglas–Peucker
 
 The [Ramer–Douglas–Peucker algorithm (RDP)](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm)
 is an algorithm for reducing the number of points in a curve that is approximated
@@ -75,23 +73,18 @@ the least-perceptible change. For example, the GeoJSON file used to draw the
 continental United States above can be reduced from 531KB to 27KB with only minor
 visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
 
-### Cluster
+## Cluster
 
 [Geohash](https://en.wikipedia.org/wiki/Geohash)
 
 [Quadtree](https://en.wikipedia.org/wiki/Quadtree)
 
-
-## Number of features can be very large
-
-### Aggregate
+## Aggregate
 
 [Distance](https://www.elastic.co/guide/en/elasticsearch/reference/2.x/search-aggregations-bucket-geodistance-aggregation.html)
 
 [Geohash](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html)
 
-## Geo services tend to be slow
-
-### Serve from (fast) index
+## Serve from (fast) index
 
 [Elasticsearch](https://www.elastic.co/products/elasticsearch)
