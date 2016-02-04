@@ -67,11 +67,11 @@ line than epsilon, the curve is split in two parts.
 
 ### Visvalingam–Whyatt
 
-While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338) algorithm may be more effective
-and has a remarkably intuitive explanation: it progressively removes points with
-the least-perceptible change. For example, the GeoJSON file used to draw the
-continental United States above can be reduced from 531KB to 27KB with only minor
-visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
+While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338) algorithm, used by TopoJSON,
+may be more effective and has a remarkably intuitive explanation: it progressively
+removes points with the least-perceptible change. For example, the GeoJSON file
+used to draw the continental United States above can be reduced from 531KB to 27KB
+with only minor visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
 
 ## Cluster
 
