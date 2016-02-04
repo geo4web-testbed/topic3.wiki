@@ -52,9 +52,28 @@ compression methods can be used in conjunction to return the smallest payload po
 
 ### Reduce precision
 
-[Ramer–Douglas–Peucker algorithm (RDP)](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm)
+Many use cases don't require the level of accuracy the source data offers. To
+simplify geometry to suit the displayed resolution, various line simplification
+algorithms exist.
 
-[Visvalingam’s algorithm](http://bost.ocks.org/mike/simplify/)
+#### Ramer–Douglas–Peucker
+
+The [Ramer–Douglas–Peucker algorithm (RDP)](https://en.wikipedia.org/wiki/Ramer%E2%80%93Douglas%E2%80%93Peucker_algorithm)
+is an algorithm for reducing the number of points in a curve that is approximated
+by a series of points. It does so by "thinking" of a line between the first and
+last point in a set of points that form the curve. It checks which point in between
+is farthest away from this line. If the point (and as follows, all other in-between
+points) is closer than a given distance *epsilon*, it removes all these in-between
+points. If on the other hand this *outlier point* is farther away from our imaginary
+line than epsilon, the curve is split in two parts.
+
+### Visvalingam–Whyatt
+
+While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338) algorithm may be more effective
+and has a remarkably intuitive explanation: it progressively removes points with
+the least-perceptible change. For example, the GeoJSON file used to draw the
+continental United States above can be reduced from 531KB to 27KB with only minor
+visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
 
 ### Cluster
 
