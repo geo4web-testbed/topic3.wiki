@@ -2,7 +2,7 @@
 
 Complex geo features provided by base registries (like [multi polygons](http://geojson.org/geojson-spec.html#multipolygon)) are often very accurate.
 Especially when querying feature collections, this results in very large response payloads
-eating up bandwidth and causing slow response times. For web applications, these
+wasting bandwidth and causing slow response times. For web applications, these
 payload sizes are unacceptable and will cause applications to become slow or unresponsive.
 
 There are several solutions to overcome this issue:
