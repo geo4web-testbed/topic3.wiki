@@ -50,7 +50,7 @@ section. Similar to HTTP compression, TopoJSON needs to be decompressed before t
 can be used. Since TopoJSON performs compression at another level than HTTP, these two
 compression methods can be used in conjunction to return the smallest payload possible.
 
-## Reduce precision
+## Precision
 
 Many use cases don't require the level of accuracy the source data offers. To
 simplify geometry to suit the displayed resolution, various line simplification
@@ -98,15 +98,15 @@ There are several ways to handle clustering server-side.
 ### Geohash
 
 [Geohash](https://en.wikipedia.org/wiki/Geohash) is a hierarchical spatial data
-structure which subdivides space into *buckets* of grid shape. Geohashes offer
-properties like arbitrary precision and the possibility of gradually removing
-characters from the end of the code to reduce its size (and gradually lose precision).
-Example:
+structure which subdivides space into *buckets* of grid shape. Geohashes are base32
+encoded strings of the bits of the latitude and longitude interleaved. So the
+longer the hash, the more precise it is. Geohashes offer properties like arbitrary
+precision and the possibility of gradually removing characters from the end of
+the code to reduce its size (and gradually lose precision). Example:
 
 ![Geohash](images/geohash.png)
 
-Each bucket has a short unique identifier, which can be of great help indexing these
-in an efficient manner. A popular search engine that supports geohashing is [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html).
+A popular search engine that supports geohash aggregation is [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html).
 
 ### Quadtree
 
