@@ -67,6 +67,8 @@ points) is closer than a given distance *epsilon*, it removes all these in-betwe
 points. If on the other hand this *outlier point* is farther away from our imaginary
 line than epsilon, the curve is split in two parts.
 
+![Ramer–Douglas–Peucker](images/douglas-peucker.png)
+
 ### Visvalingam–Whyatt
 
 While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338), also used by TopoJSON,
