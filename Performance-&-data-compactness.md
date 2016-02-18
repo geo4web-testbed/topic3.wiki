@@ -51,9 +51,15 @@ compression methods can be used in conjunction to return the smallest payload po
 
 ## Precision
 
-Many use cases don't require the level of accuracy the source data offers. To
-simplify geometry to suit the displayed resolution, various line simplification
-algorithms exist.
+Many use cases don't require the level of accuracy the source data offers. Most
+geo standards use [decimal degrees](https://en.wikipedia.org/wiki/Decimal_degrees)
+for expressing spatial coordinates. An easy method of degrading precision is to
+reduce the number of decimals. This can easily result in smaller payloads.
+
+Another problem is the precision of geometries. It's not unusual to have (multi)
+polygons consisting of thousands of coordinates. In many use cases, this level
+of precision is unnecessary. To simplify geometries to suit the displayed resolution,
+various line simplification algorithms exist.
 
 ### Ramer–Douglas–Peucker
 
