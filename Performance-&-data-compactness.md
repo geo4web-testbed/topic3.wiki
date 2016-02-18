@@ -1,4 +1,3 @@
-
 # Performance & data compactness
 
 Complex geo features provided by base registries (like [multi polygons](http://geojson.org/geojson-spec.html#multipolygon)) are often very accurate.
@@ -74,8 +73,8 @@ line than epsilon, the curve is split in two parts.
 While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338), also used by TopoJSON,
 may be more effective and has a remarkably intuitive explanation: it progressively
 removes points with the least-perceptible change. For example, the GeoJSON file
-used to draw the continental United States above can be reduced from 531KB to 27KB
-with only minor visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
+used to draw the continental United States can be reduced from 531KB to 27KB
+with only minor visual changes ([example](http://bost.ocks.org/mike/simplify/)).
 
 ## Clustering
 
