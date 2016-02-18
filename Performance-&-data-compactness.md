@@ -106,7 +106,7 @@ the code to reduce its size (and gradually lose precision).
 
 Each character added to the geohash represents another tree level and adds 5 bits
 of precision to the geohash. A geohash represents a rectangular area and has 32
-sub rectangles. The maximum amount of levels in Elasticsearch is 24. Example:
+sub rectangles. Example:
 
 ![Geohash](images/geohash.png)
 
