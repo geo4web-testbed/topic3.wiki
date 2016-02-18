@@ -40,7 +40,9 @@ encodes topology. Rather than representing geometries discretely, geometries in
 the TopoJSON format are stitched together from shared line segments called *arcs*.
 Arcs are sequences of points, while line strings and polygons are defined as sequences
 of arcs. Each arc is defined only once, but can be referenced several times by
-different shapes, thus reducing redundancy and decreasing the payload size.
+different shapes, thus reducing redundancy and decreasing the payload size. This
+way of storing spatial data is most efficient on polygons that share a lot of borders
+with neighbours, for example city-boundaries.
 
 Besides GeoJSON, TopoJSON supports other source formats like ESRI shapefiles and CSV.
 It is also capable of simplifying geo features, a topic we will cover in the next
@@ -67,7 +69,7 @@ line than epsilon, the curve is split in two parts.
 
 ### Visvalingam–Whyatt
 
-While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338) algorithm, used by TopoJSON,
+While Douglas–Peucker is the most well-known, the [Visvalingam–Whyatt algorithm](https://hydra.hull.ac.uk/resources/hull:8338), also used by TopoJSON,
 may be more effective and has a remarkably intuitive explanation: it progressively
 removes points with the least-perceptible change. For example, the GeoJSON file
 used to draw the continental United States above can be reduced from 531KB to 27KB
@@ -75,7 +77,20 @@ with only minor visual changes ([example here](http://bost.ocks.org/mike/simplif
 
 ## Cluster
 
-[Geohash](https://en.wikipedia.org/wiki/Geohash)
+Lots of libraries make it very easy to draw markers (geo points) on a map. However,
+spatial datasets often get very large and markers start to clutter. This image
+illustrates the problem:
+
+![Cluttered markers](images/clutter.png)
+
+Image credits: [Trifork](http://blog.trifork.com/2013/08/01/server-side-clustering-of-geo-points-on-a-map-using-elasticsearch/)
+
+### Geohash
+
+[Geohash](https://en.wikipedia.org/wiki/Geohash) is a hierarchical spatial data
+structure which subdivides space into buckets of grid shape.
+
+### Quadtree
 
 [Quadtree](https://en.wikipedia.org/wiki/Quadtree)
 
