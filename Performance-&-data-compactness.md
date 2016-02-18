@@ -75,7 +75,7 @@ removes points with the least-perceptible change. For example, the GeoJSON file
 used to draw the continental United States above can be reduced from 531KB to 27KB
 with only minor visual changes ([example here](http://bost.ocks.org/mike/simplify/)).
 
-## Cluster
+## Clustering
 
 Lots of libraries make it very easy to draw markers (geo points) on a map. However,
 spatial datasets often get very large and markers start to clutter. This image
@@ -95,7 +95,6 @@ The result we want looks like this:
 
 ### Geohash
 
-
 One of the most efficient ways to handle clustering server-side is geohashing.
 [Geohash](https://en.wikipedia.org/wiki/Geohash) is a hierarchical spatial data
 structure which subdivides space into *buckets* of grid shape. Geohashes are base32
@@ -112,12 +111,15 @@ sub rectangles. Example:
 
 A popular search engine that supports geohash aggregation is [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html).
 
-## Aggregate
+## Filtering
 
-[Distance](https://www.elastic.co/guide/en/elasticsearch/reference/2.x/search-aggregations-bucket-geodistance-aggregation.html)
+Lots of use cases need to query for all spatial objects filtered by spatial conditions.
+To reduce the payload for these kind of use cases, advanced filtering features
+can be very useful. Some possible filtering types are:
 
-[Geohash](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html)
+* Distance: this filters on all spatial objects within a specific distance from a geo point.
+* Bounding box: This filters on all spatial objects within a bounding box.
+* Geo Shape: This filters on all spatial objects within or interecting with a geo shape (e.g. polygon).
 
-## Serve from (fast) index
-
-[Elasticsearch](https://www.elastic.co/products/elasticsearch)
+For extra convenience, the above filtering types could be combined with aggregation/faceting.
+For example, it could return all objects grouped by a distance range of 1, 3, 5 and 10 km.
