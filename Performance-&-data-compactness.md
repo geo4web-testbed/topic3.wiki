@@ -83,12 +83,30 @@ illustrates the problem:
 
 ![Cluttered markers](images/clutter.png)
 
-Image credits: [Trifork](http://blog.trifork.com/2013/08/01/server-side-clustering-of-geo-points-on-a-map-using-elasticsearch/)
+Some libraries have clustering capabilities ([example](https://github.com/Leaflet/Leaflet.markercluster)),
+but this is only a partial solution to the problem. The client (browser/app) still
+has to deal with large payloads and high memory/cpu consumption, what can result in
+slow or unresponsive behavior. Therefore, it would be better if the server handles
+the clustering and only serves the necessary data for a clustered map view.
+
+The result we want looks like this:
+
+![Clustered markers](images/clutter2.png)
+
+There are several ways to handle clustering server-side.
 
 ### Geohash
 
 [Geohash](https://en.wikipedia.org/wiki/Geohash) is a hierarchical spatial data
-structure which subdivides space into buckets of grid shape.
+structure which subdivides space into *buckets* of grid shape. Geohashes offer
+properties like arbitrary precision and the possibility of gradually removing
+characters from the end of the code to reduce its size (and gradually lose precision).
+Example:
+
+![Geohash](images/geohash.png)
+
+Each bucket has a short unique identifier, which can be of great help indexing these
+in an efficient manner. A popular search engine that supports geohashing is [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html).
 
 ### Quadtree
 
