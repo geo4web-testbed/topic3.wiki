@@ -93,24 +93,24 @@ The result we want looks like this:
 
 ![Clustered markers](images/clutter2.png)
 
-There are several ways to handle clustering server-side.
-
 ### Geohash
 
+
+One of the most efficient ways to handle clustering server-side is geohashing.
 [Geohash](https://en.wikipedia.org/wiki/Geohash) is a hierarchical spatial data
 structure which subdivides space into *buckets* of grid shape. Geohashes are base32
 encoded strings of the bits of the latitude and longitude interleaved. So the
 longer the hash, the more precise it is. Geohashes offer properties like arbitrary
 precision and the possibility of gradually removing characters from the end of
-the code to reduce its size (and gradually lose precision). Example:
+the code to reduce its size (and gradually lose precision).
+
+Each character added to the geohash represents another tree level and adds 5 bits
+of precision to the geohash. A geohash represents a rectangular area and has 32
+sub rectangles. The maximum amount of levels in Elasticsearch is 24. Example:
 
 ![Geohash](images/geohash.png)
 
 A popular search engine that supports geohash aggregation is [Elasticsearch](https://www.elastic.co/guide/en/elasticsearch/reference/2.2/search-aggregations-bucket-geohashgrid-aggregation.html).
-
-### Quadtree
-
-[Quadtree](https://en.wikipedia.org/wiki/Quadtree)
 
 ## Aggregate
 
