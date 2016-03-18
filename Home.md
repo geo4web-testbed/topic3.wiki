@@ -14,8 +14,6 @@ and the [[Apiwise proposal]] first. The
 - [[URI Strategy]]
 - [[Relevant Schema.org classes & properties]]
 - [[Performance & data compactness]]
-- [[Expectations in advance]]
-- [[Structured Data]]
 - [[Large Set of Unknown Clients]]
 - [[Crawlability]]
 - [[Content negotiation]]

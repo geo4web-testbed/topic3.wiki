@@ -1,4 +1,5 @@
 *Machine-friendly, crawlable and developer-friendly (spatial) data.*
+*Linked Data, Machine-friendly data*
 
 By opening up and managing services, products and data in a way that machines and developers understand, it will be possible to integrate with other data, processes and algorithms, leading to new business opportunities.
 
