@@ -25,16 +25,46 @@ the chances that the developer will stick to your API.
 ## Code examples / SDKs
 
 While documentation may be the most important aspect here, it can also help tremendously
-to provide clear code examples or SDKs (client libraries) to get the developer
-up & running. There are tools available, like [Swagger Codegen](https://github.com/swagger-api/swagger-codegen) or [Apimatic](https://apimatic.io/),
-which can help you build & maintain client SDKs.
+to provide clear code examples or SDKs (client libraries) for common languages
+and platforms to get the developer up & running. There are tools available, like
+[Swagger Codegen](https://github.com/swagger-api/swagger-codegen) or [Apimatic](https://apimatic.io/), which can help you build & maintain client SDKs.
 
 <img src="https://apimatic.io/img/sdk-logos/cgaas.png" height="240" />
 
 ## Standards
 
-## Compatibility
+The last few years, a lot of standards have been developed in the API community.
+The most important benefit of leveraging standards is the ecosystem that has been
+built around these standards.
+
+### Swagger
+
+Swagger is a way to describe your API by conforming to the [Swagger spec](http://swagger.io/specification/). Lots of tools support Swagger as a
+input or output format. Some examples are testing tools, documentation generators
+and mocking services.
+
+Recently, the [Open API Initiative](https://openapis.org/)
+has been formed by a lot of big players like Microsoft, Google and IBM. Being the
+de-facto standard, Swagger is probably the best way to go when it comes to sharing
+your API definition.
+
+<img src="https://openapis.org/sites/cpstandard/files/styles/cpstandard_header/public/front_page_slides/images/openapi_webbanner_v1_ac-01.png?itok=tCCBQ65O" />
 
 ## Monitoring
 
+Just like measuring the analytics of your website, it's interesting to see how your
+API is being used. Monitoring your API will help finding indicators where your
+API can be improved. It can also help with debugging user problems and rpoerting
+and preventing misuse.
+
+Some tools which can help you with setting up a monitoring environment are [Runscope](https://www.runscope.com/) and [Galileo](https://getgalileo.io/).
+
+<img src="https://getgalileo.io/assets/images/home/reports-1x.png" />
+
 ## Feedback & support
+
+By following the above recommendations, chances are small the user is in need of
+any support. Still, it's a wise thing to provide a mechanism where users can submit
+feedback and ask questions. Whether it's open for the community (where you don't
+have to reply on the feedback yourself), or a closed ticketing system, depends
+on the use case and the level of service you need to provide.
