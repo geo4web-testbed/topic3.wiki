@@ -54,7 +54,7 @@ your API definition.
 
 Just like measuring the analytics of your website, it's interesting to see how your
 API is being used. Monitoring your API will help finding indicators where your
-API can be improved. It can also help with debugging user problems and rpoerting
+API can be improved. It can also help with debugging user problems and reporting
 and preventing misuse.
 
 Some tools which can help you with setting up a monitoring environment are [Runscope](https://www.runscope.com/) and [Galileo](https://getgalileo.io/).
