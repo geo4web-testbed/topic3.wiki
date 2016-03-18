@@ -11,18 +11,18 @@ We believe that offering a well-documented, findable and developer-friendly API 
 This research topic focuses on crawlability and the publication of data using the modern ecosystem of the web, which is embraced perfectly by our vision: there is no Holy Grail, you should just publish as much formats as possible. We expect that bringing together the best of the worlds of content-negotiation, JSON-LD, REST and WFS’s GeoJSON in a single publication strategy, will do this trick in a generic way for multiple datasets.
 
 ## Deliverables
-At the end of the research period we want to produce the following deliverables: 
-- RESTful Geo-JSON API. 
-- RESTful Geo-JSON-LD API. 
-- Geo-JSON-LD converted RDF NQuads. 
-- API specification documents which can be submitted to popular API search engines, portals and other API community tools. 
+At the end of the research period we want to produce the following deliverables:
+- RESTful Geo-JSON API.
+- RESTful Geo-JSON-LD API.
+- Geo-JSON-LD converted RDF NQuads.
+- API specification documents which can be submitted to popular API search engines, portals and other API community tools.
 - API documentation for better understanding on how the API works for consumers.
 - API Software Development Kits (SDK's) and code examples.
 - Different HTML representations which can be monitored through external tools (e.g. Google Analytics) to follow the crawlability performance (also after the research period, because search engines might need some time to process these pages). These representations will be hosted on different websites to test which representation (HTML + embedded JSON-LD, HTML + embedded RDFa, etc.) gets the highest score using the old SEO method of Trial and Error.
-- Report with all the research outcomes, tested vocabularies and community communication. 
+- Report with all the research outcomes, tested vocabularies and community communication.
 
 ## Procedure
-During the research period we will follow an agile procedure based on rapid development principles. This means our focus will be on results, getting answers on the research questions and possibilities for future expansion of the deliverables as mentioned above, prior to performance, scalability, code quality and other requirements we normally use for business critical software in production environments. 
+During the research period we will follow an agile procedure based on rapid development principles. This means our focus will be on results, getting answers on the research questions and possibilities for future expansion of the deliverables as mentioned above, prior to performance, scalability, code quality and other requirements we normally use for business critical software in production environments.
 
 Besides of spending unnecessary time we have no direct influence on external crawlers/search engines, so it’s very hard to estimate how much time we need to spend per feature. Using agile and rapid development we are able to quickly adjust features and code, which gives us the best possibilities for the best results.
 

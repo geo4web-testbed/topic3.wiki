@@ -1,5 +1,3 @@
-# Relevant Schema.org classes & properties
-
 ## PostalAddress
 - addressCountry **ISO 3166-1 alpha-2 country code** (http://en.wikipedia.org/wiki/ISO_3166-1)
 - addressLocality **string**

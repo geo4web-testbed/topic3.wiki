@@ -1,5 +1,3 @@
-# Performance & data compactness
-
 Complex geo features provided by base registries (like [multi polygons](http://geojson.org/geojson-spec.html#multipolygon)) are often very accurate.
 Especially when querying feature collections, this results in very large response payloads
 wasting bandwidth and causing slow response times. For web applications, these
