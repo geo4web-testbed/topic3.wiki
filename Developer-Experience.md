@@ -43,8 +43,8 @@ Swagger is a way to describe your API by conforming to the [Swagger spec](http:/
 input or output format. Some examples are testing tools, documentation generators
 and mocking services.
 
-Recently, the [Open API Initiative](https://openapis.org/)
-has been formed by a lot of big players like Microsoft, Google and IBM. Being the
+Recently, Swagger has been adopted by the [Open API Initiative](https://openapis.org/)
+which has been formed by a lot of big players like Microsoft, Google and IBM. Being the
 de-facto standard, Swagger is probably the best way to go when it comes to sharing
 your API definition.
 
