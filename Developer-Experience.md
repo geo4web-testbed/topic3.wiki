@@ -20,6 +20,8 @@ One important aspect here is the Time To First Successful Call (TTFSC). Being
 capable of doing a successful request to the API within a few minutes will increase
 the chances that the developer will stick to your API.
 
+<img src="http://blog.apiary.io/images/2014-12-04-Next-Version-of-API-Documentation/live-preview.png" height="400" />
+
 ## Code examples / SDKs
 
 While documentation may be the most important aspect here, it can also help tremendously
