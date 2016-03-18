@@ -19,4 +19,3 @@ and the [[Apiwise proposal]] first. The
 - [[Large Set of Unknown Clients]]
 - [[Crawlability]]
 - [[Content negotiation]]
-- [[Community]]
